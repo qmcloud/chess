@@ -9,9 +9,9 @@
 ## 📚 演示地址
 
 - `【演示app下载】` [https://docs.qq.com/doc/DWFBvTERET3h1a2pT](https://docs.qq.com/doc/DWFBvTERET3h1a2pT)
-- `【B站】` - [B站]([https://www.bilibili.com/video/BV155KUzfEvQ/?share_source=copy_web&vd_source=bb4eff6e0d21d4efcaaeac99f7f32fbf](https://space.bilibili.com/404705203?spm_id_from=333.788.upinfo.head.click))
-- `【联系方式】` - QQ加 407193275
 - [▶️ 点击观看 B站视频 BV1BU1DzrE9f](https://www.bilibili.com/video/BV1BU1DzrE9f)
+- `【联系方式】` - QQ加 407193275
+
 - ---------------------------------
 
 ## 📑 目录导航
