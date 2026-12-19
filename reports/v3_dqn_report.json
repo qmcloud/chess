@@ -1,0 +1,119 @@
+{
+  "model": "models\\dqn_final.pt",
+  "seeds": [
+    0
+  ],
+  "per_seed_reports": [
+    {
+      "seed": 0,
+      "vs_random": {
+        "episodes": 300,
+        "win_rate": 0.19,
+        "hu_rate": 0.5166666666666667,
+        "avg_payoff": 0.17666666666666667,
+        "fan_distribution": {
+          "平胡": 105,
+          "七对": 43,
+          "碰碰胡": 4,
+          "清一色": 3
+        }
+      },
+      "vs_heuristic": {
+        "episodes": 300,
+        "win_rate": 0.08666666666666667,
+        "hu_rate": 1.0,
+        "avg_payoff": -0.57,
+        "fan_distribution": {
+          "平胡": 246,
+          "七对": 40,
+          "清一色": 9,
+          "碰碰胡": 5
+        }
+      },
+      "strategy_quality": {
+        "episodes": 300,
+        "decisions": 2059,
+        "agree_top1": 0.09227780475959203,
+        "agree_top3": 0.2972316658572122,
+        "avg_rank_percentile": 0.4431690307965207,
+        "avg_first_ting_step": null,
+        "ting_turn_ratio": 0.0,
+        "zimo_win_rate": 0.02666666666666667,
+        "ron_win_rate": 0.07,
+        "dianpao_rate": 0.33666666666666667,
+        "avg_fan_count": 1.0
+      }
+    }
+  ],
+  "strategy_quality": {
+    "agree_top1": {
+      "mean": 0.09227780475959203,
+      "std": 0.0,
+      "n": 1
+    },
+    "agree_top3": {
+      "mean": 0.2972316658572122,
+      "std": 0.0,
+      "n": 1
+    },
+    "avg_rank_percentile": {
+      "mean": 0.4431690307965207,
+      "std": 0.0,
+      "n": 1
+    },
+    "ting_turn_ratio": {
+      "mean": 0.0,
+      "std": 0.0,
+      "n": 1
+    },
+    "zimo_win_rate": {
+      "mean": 0.02666666666666667,
+      "std": 0.0,
+      "n": 1
+    },
+    "ron_win_rate": {
+      "mean": 0.07,
+      "std": 0.0,
+      "n": 1
+    },
+    "dianpao_rate": {
+      "mean": 0.33666666666666667,
+      "std": 0.0,
+      "n": 1
+    },
+    "avg_fan_count": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 1
+    },
+    "per_seed": [
+      {
+        "episodes": 300,
+        "decisions": 2059,
+        "agree_top1": 0.09227780475959203,
+        "agree_top3": 0.2972316658572122,
+        "avg_rank_percentile": 0.4431690307965207,
+        "avg_first_ting_step": null,
+        "ting_turn_ratio": 0.0,
+        "zimo_win_rate": 0.02666666666666667,
+        "ron_win_rate": 0.07,
+        "dianpao_rate": 0.33666666666666667,
+        "avg_fan_count": 1.0
+      }
+    ]
+  },
+  "vs_random": {
+    "win_rate": {
+      "mean": 0.19,
+      "std": 0.0,
+      "n": 1
+    }
+  },
+  "vs_heuristic": {
+    "win_rate": {
+      "mean": 0.08666666666666667,
+      "std": 0.0,
+      "n": 1
+    }
+  }
+}

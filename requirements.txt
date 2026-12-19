@@ -1,0 +1,6 @@
+# 红中麻将 DQN 训练依赖（CPU 版）
+numpy>=1.24
+# rlcard 提供 DQN 算法与 Env 接口骨架
+rlcard>=1.0.7
+# torch CPU 版：DQNAgent 训练依赖；如本机已装 GPU 版可忽略此约束
+torch>=2.0

@@ -1,0 +1,16 @@
+# 训练/推理镜像构建时排除大文件与无关文件
+# models/ 在运行期由 docker-compose bind-mount 挂载，无需打进镜像
+models
+logs
+.git
+.gitignore
+
+# Python 缓存
+__pycache__
+**/__pycache__
+*.pyc
+
+# 运行日志与报告
+*.log
+report*.json
+scan_out.txt

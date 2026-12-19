@@ -1,0 +1,28 @@
+{
+  "model": "models/dqn_final.pt",
+  "seed": 123,
+  "vs_random": {
+    "episodes": 1000,
+    "win_rate": 0.117,
+    "hu_rate": 0.317,
+    "avg_payoff": 0.437,
+    "fan_distribution": {
+      "清一色": 225,
+      "碰碰胡": 235,
+      "七对": 15,
+      "平胡": 67
+    }
+  },
+  "vs_heuristic": {
+    "episodes": 1000,
+    "win_rate": 0.064,
+    "hu_rate": 0.854,
+    "avg_payoff": -1.762,
+    "fan_distribution": {
+      "清一色": 522,
+      "碰碰胡": 606,
+      "平胡": 205,
+      "七对": 39
+    }
+  }
+}

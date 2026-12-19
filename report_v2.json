@@ -1,0 +1,224 @@
+{
+  "model": "models/v2/nfsp_final.pt",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "per_seed_reports": [
+    {
+      "seed": 0,
+      "vs_random": {
+        "episodes": 100,
+        "win_rate": 0.03,
+        "hu_rate": 0.17,
+        "avg_payoff": -0.04,
+        "fan_distribution": {
+          "平胡": 15,
+          "七对": 2
+        }
+      },
+      "vs_heuristic": {
+        "episodes": 100,
+        "win_rate": 0.01,
+        "hu_rate": 0.98,
+        "avg_payoff": -1.17,
+        "fan_distribution": {
+          "碰碰胡": 15,
+          "清一色": 24,
+          "平胡": 58,
+          "七对": 4
+        }
+      },
+      "strategy_quality": {
+        "episodes": 100,
+        "decisions": 849,
+        "agree_top1": 0.09540636042402827,
+        "agree_top3": 0.3027090694935218,
+        "avg_rank_percentile": 0.43592708495535354,
+        "avg_first_ting_step": null,
+        "ting_turn_ratio": 0.0,
+        "zimo_win_rate": 0.0,
+        "ron_win_rate": 0.03,
+        "dianpao_rate": 0.35,
+        "avg_fan_count": 1.0
+      }
+    },
+    {
+      "seed": 1,
+      "vs_random": {
+        "episodes": 100,
+        "win_rate": 0.02,
+        "hu_rate": 0.21,
+        "avg_payoff": -0.13,
+        "fan_distribution": {
+          "平胡": 18,
+          "七对": 2,
+          "碰碰胡": 1
+        }
+      },
+      "vs_heuristic": {
+        "episodes": 100,
+        "win_rate": 0.02,
+        "hu_rate": 0.99,
+        "avg_payoff": -1.25,
+        "fan_distribution": {
+          "清一色": 30,
+          "平胡": 48,
+          "碰碰胡": 20,
+          "七对": 5
+        }
+      },
+      "strategy_quality": {
+        "episodes": 100,
+        "decisions": 892,
+        "agree_top1": 0.1031390134529148,
+        "agree_top3": 0.3352017937219731,
+        "avg_rank_percentile": 0.4214619959014579,
+        "avg_first_ting_step": null,
+        "ting_turn_ratio": 0.0,
+        "zimo_win_rate": 0.02,
+        "ron_win_rate": 0.01,
+        "dianpao_rate": 0.35,
+        "avg_fan_count": 1.0
+      }
+    },
+    {
+      "seed": 2,
+      "vs_random": {
+        "episodes": 100,
+        "win_rate": 0.05,
+        "hu_rate": 0.17,
+        "avg_payoff": 0.09,
+        "fan_distribution": {
+          "平胡": 13,
+          "七对": 3,
+          "清一色": 1,
+          "碰碰胡": 1
+        }
+      },
+      "vs_heuristic": {
+        "episodes": 100,
+        "win_rate": 0.04,
+        "hu_rate": 1.0,
+        "avg_payoff": -1.06,
+        "fan_distribution": {
+          "清一色": 30,
+          "平胡": 53,
+          "碰碰胡": 15,
+          "七对": 5
+        }
+      },
+      "strategy_quality": {
+        "episodes": 100,
+        "decisions": 799,
+        "agree_top1": 0.11013767209011265,
+        "agree_top3": 0.3429286608260325,
+        "avg_rank_percentile": 0.4190998092437389,
+        "avg_first_ting_step": null,
+        "ting_turn_ratio": 0.0,
+        "zimo_win_rate": 0.01,
+        "ron_win_rate": 0.03,
+        "dianpao_rate": 0.29,
+        "avg_fan_count": 1.0
+      }
+    }
+  ],
+  "strategy_quality": {
+    "agree_top1": {
+      "mean": 0.10289434865568524,
+      "std": 0.006016520672175958,
+      "n": 3
+    },
+    "agree_top3": {
+      "mean": 0.32694650801384245,
+      "std": 0.01742634381868809,
+      "n": 3
+    },
+    "avg_rank_percentile": {
+      "mean": 0.4254962967001834,
+      "std": 0.007438458136362319,
+      "n": 3
+    },
+    "ting_turn_ratio": {
+      "mean": 0.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "zimo_win_rate": {
+      "mean": 0.01,
+      "std": 0.008164965809277261,
+      "n": 3
+    },
+    "ron_win_rate": {
+      "mean": 0.023333333333333334,
+      "std": 0.009428090415820633,
+      "n": 3
+    },
+    "dianpao_rate": {
+      "mean": 0.33,
+      "std": 0.0282842712474619,
+      "n": 3
+    },
+    "avg_fan_count": {
+      "mean": 1.0,
+      "std": 0.0,
+      "n": 3
+    },
+    "per_seed": [
+      {
+        "episodes": 100,
+        "decisions": 849,
+        "agree_top1": 0.09540636042402827,
+        "agree_top3": 0.3027090694935218,
+        "avg_rank_percentile": 0.43592708495535354,
+        "avg_first_ting_step": null,
+        "ting_turn_ratio": 0.0,
+        "zimo_win_rate": 0.0,
+        "ron_win_rate": 0.03,
+        "dianpao_rate": 0.35,
+        "avg_fan_count": 1.0
+      },
+      {
+        "episodes": 100,
+        "decisions": 892,
+        "agree_top1": 0.1031390134529148,
+        "agree_top3": 0.3352017937219731,
+        "avg_rank_percentile": 0.4214619959014579,
+        "avg_first_ting_step": null,
+        "ting_turn_ratio": 0.0,
+        "zimo_win_rate": 0.02,
+        "ron_win_rate": 0.01,
+        "dianpao_rate": 0.35,
+        "avg_fan_count": 1.0
+      },
+      {
+        "episodes": 100,
+        "decisions": 799,
+        "agree_top1": 0.11013767209011265,
+        "agree_top3": 0.3429286608260325,
+        "avg_rank_percentile": 0.4190998092437389,
+        "avg_first_ting_step": null,
+        "ting_turn_ratio": 0.0,
+        "zimo_win_rate": 0.01,
+        "ron_win_rate": 0.03,
+        "dianpao_rate": 0.29,
+        "avg_fan_count": 1.0
+      }
+    ]
+  },
+  "vs_random": {
+    "win_rate": {
+      "mean": 0.03333333333333333,
+      "std": 0.012472191289246473,
+      "n": 3
+    }
+  },
+  "vs_heuristic": {
+    "win_rate": {
+      "mean": 0.023333333333333334,
+      "std": 0.012472191289246471,
+      "n": 3
+    }
+  }
+}

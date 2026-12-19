@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<string>", line 11, in <module>
+    action = agent.step(state)
+  File "C:\Users\Administrator\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\rlcard\agents\nfsp_agent.py", line 185, in step
+    probs = remove_illegal(probs, legal_actions)
+  File "C:\Users\Administrator\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\rlcard\utils\utils.py", line 192, in remove_illegal
+    probs[legal_actions] = 1 / len(legal_actions)
+                           ~~^~~~~~~~~~~~~~~~~~~~
+ZeroDivisionError: division by zero

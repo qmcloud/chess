@@ -1,0 +1,25 @@
+{
+ "model": "ting-first-greedy",
+ "episodes": 150,
+ "per_seed": [
+  {
+   "ting_turn_ratio": 0.20634920634920634,
+   "avg_first_ting_step": 4.185714285714286,
+   "dianpao_rate": 0.12,
+   "zhong_discard_count": 0
+  },
+  {
+   "ting_turn_ratio": 0.1158021712907117,
+   "avg_first_ting_step": 4.176470588235294,
+   "dianpao_rate": 0.15333333333333332,
+   "zhong_discard_count": 0
+  },
+  {
+   "ting_turn_ratio": 0.1997563946406821,
+   "avg_first_ting_step": 4.253333333333333,
+   "dianpao_rate": 0.15333333333333332,
+   "zhong_discard_count": 0
+  }
+ ],
+ "mean_ting_turn_ratio": 0.17396925742686672
+}

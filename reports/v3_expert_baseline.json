@@ -1,0 +1,14 @@
+{
+  "episodes": 150,
+  "decisions": 775,
+  "agree_top1": 0.7238709677419355,
+  "agree_top3": 0.9329032258064516,
+  "avg_rank_percentile": 0.059865886801370775,
+  "avg_first_ting_step": 4.466666666666667,
+  "ting_turn_ratio": 0.212636695018226,
+  "zhong_discard_count": 0,
+  "zimo_win_rate": 0.15333333333333332,
+  "ron_win_rate": 0.14666666666666667,
+  "dianpao_rate": 0.15333333333333332,
+  "avg_fan_count": 1.0
+}
